@@ -1,0 +1,27 @@
+// Question-answer sections for long Search Console queries (seo-ops B56, analysis 4 Dec 2026).
+// Each H2 is the exact query a page already ranks for (positions 7.8-10, 0% CTR, GSC 19 Sep - 2 Dec 2026).
+// Facts come from the page itself, aiuta.com, and the Style BFF, Cladwell and Alta Daily Google Play listings, opened 4 Dec 2026.
+const a = (href, label) => '<a href="' + href + '">' + label + '</a>';
+const p = (answer, detail) => answer + '</p><p>' + detail;
+export const depthAnswers20261204 = {
+  '/blog/best-virtual-try-on-apps/': { sections: [
+    ['What are the best AIUTA alternatives for fashion virtual try-on?', p('AIUTA sells virtual try-on and AI product images to fashion brands such as ASOS, so it is not an app you download yourself. If you just want to see clothes on you, use Google\'s try-on for products listed on Google, or Style BFF to try any look on your own photo.', 'Google\'s try-on only works on clothes Google lists in Search and Shopping. Style BFF works with screenshots and links from Pinterest, Instagram and online stores. If you run a fashion brand and are comparing try-on vendors, read ' + a('/blog/aiuta-alternatives/', 'AIUTA alternatives for fashion virtual try-on') + '.')],
+    ['What apps let me try on clothes virtually before buying?', p('Style BFF lets you try clothes from any store, Pinterest or Instagram link on your own photo before you buy. Google\'s built-in try-on works for clothes listed in Google Search and Shopping.', 'Alta uses an avatar of you instead of a photo, and Acloset and Fits add try-on inside a digital closet. Treat every result as a styling preview: it shows color and overall look well, but not exact fit or fabric. Check size charts before you order.')]
+  ] },
+  '/blog/how-to-look-more-attractive-as-a-woman/': { sections: [
+    ['How to be more attractive as a woman', p('Wear clothes that fit, put a color that suits you near your face, and show a little of your shape. Then add good grooming and good posture, which change how every outfit looks.', 'Fit comes first: have the pieces you wear most tailored. Next, find your colors with a ' + a('/quiz/', 'free color season quiz') + ' and wear them in tops, scarves and earrings. Change one thing at a time so you can see what works.')],
+    ['How to look more attractive as a girl', p('Start with fit: clothes that skim your body look better than clothes that are tight or baggy. Then pick colors that suit your skin tone, and keep hair, skin and posture looked after.', 'You do not need new clothes for this. Try your best-fitting top with your best-fitting bottoms, add one color that flatters you, and stand tall. ' + a('/blog/how-to-look-good-every-day/', 'How to look good every day') + ' has a simple daily checklist.')]
+  ] },
+  '/blog/how-to-look-expensive-on-a-budget/': { sections: [
+    ['How to make cheap clothes look expensive: pros and cons', p('You can make cheap clothes look expensive by tailoring them, keeping them pressed and sticking to solid neutral colors. The upside is a polished look for little money; the downside is that thin fabrics still pill, fade and lose shape faster.', 'Pros: tailoring and care are cheap, work on clothes you already own, and make a bigger difference than labels. Cons: you will replace budget pieces more often, and some fabrics never drape like wool or silk. Spend more on the pieces you wear most, like coats, shoes and trousers, and save on trend items.')]
+  ] },
+  '/blog/best-ai-personal-stylist-app/': { sections: [
+    ['What are the best personal stylist apps for wealthy clients?', p('If budget is not the issue, choose an app that adds human stylists, like Indyx, or pair a human stylist with an AI app for daily outfits. Style BFF covers the daily part: it plans outfits from your own wardrobe and shows them on your photo, so a stylist\'s sessions go further.', 'A human personal stylist typically costs $100 to $400 a session, so most people see one a few times a year. An AI stylist fills the days in between: what to wear today, whether a new piece works with what you own, and how it looks on you before you buy.')]
+  ] },
+  '/compare/': { sections: [
+    ['Best outfit recommendation apps for people who hate shopping', p('If you hate shopping, pick an app that builds outfits from clothes you already own, such as Style BFF, Cladwell or Alta. Style BFF also shows the outfit on your own photo, so you can see what works without buying anything new.', 'Cladwell and Alta suggest daily outfits from your closet based on the weather and your plans. Style BFF does the same and renders the look on you. When you do need something new, a closet app shows the gap first, so you buy one piece instead of browsing for hours. ' + a('/blog/how-to-find-wardrobe-gaps-before-shopping/', 'How to find wardrobe gaps') + '.')]
+  ] },
+  '/blog/what-colors-look-good-on-brown-skin/': { sections: [
+    ['What colors look good on light brown skin?', p('Light brown skin usually looks best in rich, clear colors like emerald, cobalt, mustard, rust, fuchsia and ivory. Washed-out pastels and beiges close to your own skin tone can look flat, so wear those away from your face.', 'Check your undertone first: warm light brown skin suits rust, mustard and olive, while cool light brown skin suits cobalt, fuchsia and emerald. Hold each color under your chin in daylight and keep the ones that make your skin look even and bright.')]
+  ] }
+};
