@@ -19,8 +19,12 @@ import { depthBlogB } from '../content/depth-blog-b-2026-11-27.mjs';
 import { depthExtra } from '../content/depth-extra-2026-11-27.mjs';
 import { depthExtra2 } from '../content/depth-extra2-2026-11-27.mjs';
 import { depthLinks } from '../content/depth-links-2026-11-27.mjs';
+import { depth20261128 } from '../content/depth-2026-11-28.mjs';
+import { depth20261130 } from '../content/depth-2026-11-30.mjs';
+import { depth20261203 } from '../content/depth-2026-12-03.mjs';
+import { depth20261204 } from '../content/depth-2026-12-04.mjs';
 const DEPTH = {};
-for (const m of [depthFeatures, depthBlogA, depthBlogB, depthExtra, depthExtra2, depthLinks]) for (const [k, v] of Object.entries(m)) { const d = DEPTH[k] || (DEPTH[k] = {sections: [], faq: []}); d.sections.push(...(v.sections || [])); d.faq.push(...(v.faq || [])); }
+for (const m of [depthFeatures, depthBlogA, depthBlogB, depthExtra, depthExtra2, depthLinks, depth20261128, depth20261130, depth20261203, depth20261204]) for (const [k, v] of Object.entries(m)) { const d = DEPTH[k] || (DEPTH[k] = {sections: [], faq: []}); d.sections.push(...(v.sections || [])); d.faq.push(...(v.faq || [])); }
 for (const d of Object.values(DEPTH)) d.sections.sort((x, y) => (x[0].startsWith('Sources') ? 1 : 0) - (y[0].startsWith('Sources') ? 1 : 0));
 const DEPTH_UPDATED = '2026-11-27';
 // Adds extra sections (before Sources / Related) and FAQs to existing pages (seo-ops B22, B23).
